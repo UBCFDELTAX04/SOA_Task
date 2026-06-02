@@ -4,3 +4,4 @@ Answer: Git is a distributed version control system used to track changes in sou
 Answer: Git helps developers track changes, collaborate with team members, and manage project versions effectively. It provides features such as branching, merging, and rollback, which make development safer and more organized. Git also helps prevent data loss and simplifies teamwork on software projects.
 3. Difference between Git and GitHub
 Answer : Git is a version control tool installed on a local machine to track and manage code changes. GitHub is a cloud-based platform that hosts Git repositories online, enabling collaboration, code sharing, pull requests, and project management among developers working from different locations.
+Three git commands learned
