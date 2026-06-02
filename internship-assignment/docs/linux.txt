@@ -1,0 +1,6 @@
+1. What is Linux
+Answer: Linux is an open-source operating system that manages computer hardware and software resources. It is widely used in servers, cloud platforms, embedded systems, and personal computers. Linux is known for its security, stability, flexibility, and support for command-line operations, making it popular among developers and system administrators.
+2. Three commands learned
+mkdir: Creates a new directory or folder.
+cd: Changes the current working directory.
+pwd: Displays the full path of the current working directory.
